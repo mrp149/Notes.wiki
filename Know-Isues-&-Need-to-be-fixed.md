@@ -1,6 +1,6 @@
 1. Madlen issues 
 
- 1.1 Madlen stext [https://github.com/mrp149/Notes/issues/1]
+ 1.1 [stext](https://github.com/mrp149/Notes/issues/1)
  1.2  W in list flag  means Wide list
  1.3  the wide list is not implemented
  1.4  the pagination can be off
